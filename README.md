@@ -1,7 +1,5 @@
 # A-Tour-Of-Rust
 
-====
-
 Sample code for "Rust by Example"
 
 See. https://doc.rust-lang.org/stable/rust-by-example/
