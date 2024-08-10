@@ -1,5 +1,5 @@
 pub fn primitives() {
-	// Variables can be type annotated.
+    // Variables can be type annotated.
     let logical: bool = true;
 
     let a_float: f64 = 1.0;  // Regular annotation
