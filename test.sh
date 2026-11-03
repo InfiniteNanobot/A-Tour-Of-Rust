@@ -1,7 +1,7 @@
 #!/bin/bash
 
 rustc --version && cargo --version
-for d in hello_world primitives custom_types
+for d in 01.hello_world 02.primitives 03.custom_types
 do
   echo ""
   echo "===== dir:" $d "====="
