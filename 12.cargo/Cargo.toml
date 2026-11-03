@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "build_script",
+    "conventions",
+    "dependencies/app",
+    "dependencies/helper",
+    "testing",
+]
+resolver = "2"

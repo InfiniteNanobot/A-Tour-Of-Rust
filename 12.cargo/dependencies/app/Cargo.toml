@@ -1,0 +1,9 @@
+[package]
+name = "dependency_app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Registry dependency example: serde = "1"
+# Git dependency example: rand = { git = "https://github.com/rust-random/rand" }
+helper = { path = "../helper" }
